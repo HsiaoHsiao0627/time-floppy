@@ -3,7 +3,7 @@
 
 :: StoryData
 {
-  "ifid": "DD9BE1B1-1505-4CFE-8A70-52C11015543E",
+  "ifid": "A8867394-7465-4508-9A4F-27F4293D4E41",
   "format": "Harlowe",
   "format-version": "3.3.9",
   "start": "start",
@@ -18,6 +18,16 @@
   },
   "zoom": 0.6
 }
+
+:: hal.tracks {"position": "100,250", "size": "100,100"}
+bgm_now: audio/Time-Floppy_bgm1_now.mp3
+bgm_ch1: audio/Time-Floppy_bgm2_ch1.mp3
+bgm_ch2: audio/Time-Floppy_bgm3_ch2.mp3
+bgm_ch3: audio/Time-Floppy_bgm4_ch3.mp3
+bgm_ch4: audio/Time-Floppy_bgm5_ch4.mp3
+bgm_shard: audio/Time-Floppy_bgm6_shard.mp3
+bgm_end: audio/Time-Floppy_bgm7_end.mp3
+
 
 :: start [cover] {"position": "300,250", "size": "100,100"}
 <div class="scene">
@@ -254,7 +264,7 @@
 </div>
 
 
-:: 碎片一：慢下來想清楚 [chapter1] {"position": "750,850", "size": "100,100"}
+:: 碎片一：慢下來想清楚 [chapter1 shard] {"position": "750,850", "size": "100,100"}
 <div class="cinema">
 <img class="backdrop" src="images/Time-Floppy_passage9.jpeg" alt="">
 <img src="images/Time-Floppy_passage9.jpeg" alt="">
@@ -388,7 +398,7 @@
 </div>
 
 
-:: 碎片二：抽象的階梯 [chapter2] {"position": "1000,700", "size": "100,100"}
+:: 碎片二：抽象的階梯 [chapter2 shard] {"position": "1000,700", "size": "100,100"}
 <div class="cinema">
 <img class="backdrop" src="images/Time-Floppy_passage14.jpeg" alt="">
 <img src="images/Time-Floppy_passage14.jpeg" alt="">
@@ -412,8 +422,8 @@
 
 
 :: 畢業典禮後的月台 [chapter3] {"position": "1250,400", "size": "100,100"}
-<div class="scene">
-<div class="pic"><img src="images/Time-Floppy_passage15.jpeg" alt="畢業典禮後的月台">
+<div class="scene wide">
+<div class="pic"><video autoplay muted loop playsinline poster="video/Time-Floppy_video15_poster.jpg"><source src="video/Time-Floppy_video15.mp4" type="video/mp4"></video>
 </div>
 
 <div class="txt">
@@ -437,8 +447,8 @@
 
 
 :: 半導體列車 [chapter3] {"position": "1150,550", "size": "100,100"}
-<div class="scene">
-<div class="pic"><img src="images/Time-Floppy_passage16A.jpeg" alt="半導體列車">
+<div class="scene wide">
+<div class="pic"><video autoplay muted loop playsinline poster="video/Time-Floppy_video16A_poster.jpg"><source src="video/Time-Floppy_video16A.mp4" type="video/mp4"></video>
 </div>
 
 <div class="txt">
@@ -459,8 +469,8 @@
 
 
 :: 停駛的 AI 列車 [chapter3] {"position": "1350,550", "size": "100,100"}
-<div class="scene">
-<div class="pic"><img src="images/Time-Floppy_passage16B.jpeg" alt="停駛的 AI 列車">
+<div class="scene wide">
+<div class="pic"><video autoplay muted loop playsinline poster="video/Time-Floppy_video16B_poster.jpg"><source src="video/Time-Floppy_video16B.mp4" type="video/mp4"></video>
 </div>
 
 <div class="txt">
@@ -481,8 +491,8 @@
 
 
 :: 車窗裡的倒影 [chapter3] {"position": "1250,700", "size": "100,100"}
-<div class="scene">
-<div class="pic"><img src="images/Time-Floppy_passage17.jpeg" alt="車窗裡的倒影">
+<div class="scene wide">
+<div class="pic"><video autoplay muted loop playsinline poster="video/Time-Floppy_video17_poster.jpg"><source src="video/Time-Floppy_video17.mp4" type="video/mp4"></video>
 </div>
 
 <div class="txt">
@@ -506,7 +516,7 @@
 </div>
 
 
-:: 碎片三：拆解問題的能力 [chapter3] {"position": "1250,850", "size": "100,100"}
+:: 碎片三：拆解問題的能力 [chapter3 shard] {"position": "1250,850", "size": "100,100"}
 <div class="cinema">
 <img class="backdrop" src="images/Time-Floppy_passage18.jpeg" alt="">
 <img src="images/Time-Floppy_passage18.jpeg" alt="">
@@ -658,7 +668,7 @@
 </div>
 
 
-:: 終點亦是起點 [chapter4] {"position": "1800,850", "size": "100,100"}
+:: 終點亦是起點 [chapter4 finale] {"position": "1800,850", "size": "100,100"}
 <div class="ending">
 <img class="w40" src="images/Time-Floppy_passage24.jpeg" alt="終點亦是起點">
 <div class="lines">
@@ -682,7 +692,7 @@
 (unless: (passage:)'s tags contains "cover")[<div class="back">(link-undo: "← 返回上一頁")</div>]
 
 
-:: 多組員版本 [chapter4] {"position": "1800,1000", "size": "100,100"}
+:: 多組員版本 [chapter4 finale] {"position": "1800,1000", "size": "100,100"}
 <div class="ending">
 <img class="w40" src="images/Time-Floppy_passage24.jpeg" alt="終點亦是起點">
 <div class="lines">
@@ -712,24 +722,24 @@
 
 :: 音樂放置的語法 {"position": "100,400", "size": "100,100"}
 <!--
-想加背景音樂時：
-1. 把 mp3 放進 audio 資料夾，例如 audio/Time-Floppy-bg-music.mp3
-2. 新增一個名稱剛好叫 hal.tracks 的段落，內容一行一首：
-   bgm_TF: audio/Time-Floppy-bg-music.mp3
-3. 在 start 段落最上面加這兩行：
+本作品的背景音樂是「自動換曲」，不需要在段落裡寫 (track:)：
+1. 音檔放在 audio 資料夾，在 hal.tracks 段落裡一行定義一首，格式是「名稱: 路徑」。
+2. StoryScript 最後面的「背景音樂自動換曲」程式會依目前段落的 tag 選曲：
+   finale → bgm_end、shard → bgm_shard、chapter1～4 → bgm_ch1～4，其他 → bgm_now。
+3. 想讓某一頁換別首：替那一頁加上對應的 tag 即可。
+4. 想換掉某一首：把新的 mp3 用同樣的檔名覆蓋到 audio 資料夾。
+5. 瀏覽器不允許還沒點過頁面就出聲，所以封面是安靜的，第一次點擊後音樂才開始。
 -->
-(track: 'bgm_TF', 'loop', 'play')
-(track: 'bgm_TF', 'playwhenpossible')
-<!-- 4. 想在某一頁把音量淡出到 15%，六秒內完成： -->
-(track: 'bgm_TF', 'fadeto', 6, 0.15)
 
 
 :: 影片放置的語法 {"position": "100,550", "size": "100,100"}
 <!--
-想把某一頁的圖換成影片時：把 mp4 放進 video 資料夾，
-再把 .pic 裡的 <img> 換成下面這行（autoplay 可拿掉）：
+動圖（循環播放的靜音影片）的寫法。影片放進 video 資料夾，
+把 .pic 裡的 <img> 換成下面這行；橫式影片請把外層改成 <div class="scene wide">。
+muted 不能拿掉：瀏覽器只允許「靜音」的影片自動播放。
+poster 是影片載入前先顯示的圖。
 -->
-<div class="pic"><video controls autoplay><source src="video/Time-Floppy_video1.mp4" type="video/mp4"></video></div>
+<div class="pic"><video autoplay muted loop playsinline poster="video/Time-Floppy_video15_poster.jpg"><source src="video/Time-Floppy_video15.mp4" type="video/mp4"></video></div>
 
 
 :: StoryScript [script]
@@ -822,6 +832,113 @@
         Array.prototype.forEach.call(document.querySelectorAll("tw-passage"), setup);
     });
 }());
+
+/* ============================================================
+   背景音樂自動換曲（本作品專用）
+   ------------------------------------------------------------
+   不用在每個段落寫 (track:)。這段程式會看「目前段落的 tag」
+   決定該播哪一首，換幕時舊曲淡出、新曲淡入。
+   音軌本身定義在 hal.tracks 段落。
+
+   規則（由上往下比對，先符合的先用）：
+     finale    → bgm_end    結尾
+     shard     → bgm_shard  記憶碎片
+     chapter1  → bgm_ch1    第一章
+     chapter2  → bgm_ch2    第二章
+     chapter3  → bgm_ch3    第三章
+     chapter4  → bgm_ch4    第四章
+     其他（cover、chapter0）→ bgm_now  2026 年的圖書館
+
+   為什麼不用 HAL 的 fadeout：HAL 的淡出是排一段動畫、
+   結束時才停止音樂。讀者若在淡出途中按「返回上一頁」，
+   該繼續播的那首會被停掉。這裡每次換曲前先取消進行中的動畫。
+
+   瀏覽器規定：使用者還沒點過頁面前不能自動播放聲音，
+   所以封面是安靜的，讀者第一次點擊時音樂才開始。
+============================================================ */
+(function () {
+    var RULES = [
+        ["finale",   "bgm_end"],
+        ["shard",    "bgm_shard"],
+        ["chapter1", "bgm_ch1"],
+        ["chapter2", "bgm_ch2"],
+        ["chapter3", "bgm_ch3"],
+        ["chapter4", "bgm_ch4"]
+    ];
+    var DEFAULT = "bgm_now";
+    var FADE_MS = 1500;
+    var current = null;
+
+    function tracks() {
+        return (window.Chapel && Chapel.Audio && Chapel.Audio.classes.Track)
+            ? Chapel.Audio.classes.Track.list : [];
+    }
+
+    function pick() {
+        var story = document.querySelector("tw-story");
+        var tags = ((story && story.getAttribute("tags")) || "").split(/\s+/);
+        for (var i = 0; i < RULES.length; i++) {
+            if (tags.indexOf(RULES[i][0]) !== -1) return RULES[i][1];
+        }
+        return DEFAULT;
+    }
+
+    function fullVolume(t) {
+        return t.getVolume() * Chapel.Audio.master.volume;
+    }
+
+    function fadeIn(t) {
+        var el = t.unwrap;
+        t.$el.stop(true);                      /* 取消還在跑的淡出 */
+        el.loop = true;
+        if (el.paused) {
+            el.volume = 0;
+            var p = el.play();
+            if (p && p.catch) {
+                p.catch(armGesture);           /* 被瀏覽器擋下：等讀者第一次點擊再試一次 */
+            }
+        }
+        t.$el.animate({ volume: fullVolume(t) }, FADE_MS);
+    }
+
+    function fadeOut(t) {
+        var el = t.unwrap;
+        if (el.paused) return;
+        t.$el.stop(true).animate({ volume: 0 }, FADE_MS, function () {
+            el.pause();
+            el.currentTime = 0;                /* 下次回到這一幕時從頭播 */
+        });
+    }
+
+    /* 用「捕獲階段」監聽：Harlowe 的連結會攔下點擊事件，
+       一般的 click 監聽收不到，讀者點了「開始閱讀」音樂也不會響 */
+    var GESTURES = ["pointerdown", "keydown", "touchend"];
+    var armed = false;
+    function armGesture() {
+        if (armed) return;
+        armed = true;
+        var h = function () {
+            armed = false;
+            GESTURES.forEach(function (e) { document.removeEventListener(e, h, true); });
+            sync();
+        };
+        GESTURES.forEach(function (e) { document.addEventListener(e, h, true); });
+    }
+
+    function sync() {
+        current = pick();
+        tracks().forEach(function (t) {
+            if (t.id === current) fadeIn(t); else fadeOut(t);
+        });
+    }
+
+    /* Harlowe 每換一頁都會更新 <tw-story tags="...">，盯著它就知道換幕了 */
+    new MutationObserver(function () {
+        if (pick() !== current) sync();
+    }).observe(document.body, { attributes: true, attributeFilter: ["tags"], subtree: true });
+
+    setTimeout(sync, 0);
+})();
 
 
 :: StoryStylesheet [stylesheet]
@@ -1717,6 +1834,17 @@ tw-passage:has(.cinema) .back:hover {
     text-shadow: 0 0 .5em rgba(142, 240, 176, .8);
 }
 
+/* 動圖（橫式影片）的場景：影片是 16:9，放在 40% 的欄位裡太小，
+   改成左 56% 給影片。用法：<div class="scene wide"> */
+.scene.wide {
+    grid-template-columns: 56% 1fr;
+    align-items: center;              /* 橫式影片比文字矮，上下置中比較平衡 */
+}
+
+.pic video {
+    background: #000;                 /* 影片載入前不會閃白 */
+}
+
 /* 結尾頁署名下方的 AI 工具說明：次要資訊，退一階 */
 .credits p.role {
     margin-top: .8em;
@@ -1748,7 +1876,8 @@ tw-passage:has(.cinema) .back:hover {
         padding: 1rem 1rem 2rem 2.6rem;
     }
 
-    .scene {
+    .scene,
+    .scene.wide {
         grid-template-columns: 1fr;
         gap: 1.2rem;
         padding: 1.2rem;
