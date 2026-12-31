@@ -77,9 +77,7 @@ bgm_end: audio/Time-Floppy_bgm7_end.mp3
 
 :: 滑落的磁碟片 [chapter0] {"position": "600,250", "size": "100,100"}
 <div class="scene">
-<div class="pic"><div class="frame"><img src="images/Time-Floppy_passage2.jpeg" alt="滑落的磁碟片">
-<div class="ov ov-pen label" style="left:57.5%; top:62%; width:15.5%;"><span>電算系．</span><span>期中作業</span></div>
-</div>
+<div class="pic"><img src="images/Time-Floppy_passage2.jpeg" alt="滑落的磁碟片">
 </div>
 
 <div class="txt">
@@ -130,17 +128,17 @@ bgm_end: audio/Time-Floppy_bgm7_end.mp3
 :: 矩陣檔_毀損 [chapter0] {"position": "700,100", "size": "100,100"}
 <div class="cinema">
 <img class="backdrop" src="images/Time-Floppy_passage4.jpeg" alt="">
-<img src="images/Time-Floppy_passage4.jpeg" alt="">
+<img class="bright" src="images/Time-Floppy_passage4.jpeg" alt="">
 <div class="lines">
 
-(after: 1.2s)[<p>螢幕上閃過一大片亂碼，接著跳出一行字：</p>]
+<p style="--at:1.2s">螢幕上閃過一大片亂碼，接著跳出一行字：</p>
 
-(after: 4s)[<p class="dos">「讀取錯誤：資料不完整。」</p>]
+<p class="dos" style="--at:4s">「讀取錯誤：資料不完整。」</p>
 
-(after: 6.5s)[<p>像一道還沒學過前面幾章就翻到的習題，怎麼看都看不懂。也許要先找到故事的起點，這個檔案才讀得出來。</p>]
+<p style="--at:6.5s">像一道還沒學過前面幾章就翻到的習題，怎麼看都看不懂。也許要先找到故事的起點，這個檔案才讀得出來。</p>
 
-(after: 10.5s)[<div class="paths">
-[[按下 Esc，回到磁碟目錄->磁碟目錄_未解鎖]]</div>]
+<div class="paths" style="--at:10.5s">
+[[按下 Esc，回到磁碟目錄->磁碟目錄_未解鎖]]</div>
 
 </div>
 </div>
@@ -149,17 +147,17 @@ bgm_end: audio/Time-Floppy_bgm7_end.mp3
 :: 職涯檔_未解鎖 [chapter0] {"position": "850,100", "size": "100,100"}
 <div class="cinema">
 <img class="backdrop" src="images/Time-Floppy_passage5.jpeg" alt="">
-<img src="images/Time-Floppy_passage5.jpeg" alt="">
+<img class="full" src="images/Time-Floppy_passage5.jpeg" alt="">
 <div class="lines">
 
-(after: 1.2s)[<p>游標轉了好幾圈，最後只出現一個像素畫成的鎖頭。</p>]
+<p style="--at:1.2s">游標轉了好幾圈，最後只出現一個像素畫成的鎖頭。</p>
 
-(after: 4.5s)[<p class="dos">「執行失敗：缺少前置檔案。」</p>]
+<p class="dos" style="--at:4.5s">「執行失敗：缺少前置檔案。」</p>
 
-(after: 7.5s)[<p>一個人的職涯，總不會憑空開始。她得先知道，那個人是怎麼走進這間學校的。</p>]
+<p style="--at:7.5s">一個人的職涯，總不會憑空開始。她得先知道，那個人是怎麼走進這間學校的。</p>
 
-(after: 11s)[<div class="paths">
-[[按下 Esc，回到磁碟目錄->磁碟目錄_未解鎖]]</div>]
+<div class="paths" style="--at:11s">
+[[按下 Esc，回到磁碟目錄->磁碟目錄_未解鎖]]</div>
 
 </div>
 </div>
@@ -266,31 +264,31 @@ bgm_end: audio/Time-Floppy_bgm7_end.mp3
 
 :: 碎片一：慢下來想清楚 [chapter1 shard] {"position": "750,850", "size": "100,100"}
 <div class="cinema">
-<img class="backdrop" src="images/Time-Floppy_passage9.jpeg" alt="">
-<img src="images/Time-Floppy_passage9.jpeg" alt="">
+<img class="backdrop sky" src="images/Time-Floppy_passage9.jpeg" alt="">
+<img class="bright" src="images/Time-Floppy_passage9.jpeg" alt="">
 <div class="lines">
 
-(after: 1.2s)[<p>在那個什麼都很慢的年代，程式要排隊、報表要等、磁碟片會中毒。</p>]
+<p style="--at:1.2s">在那個什麼都很慢的年代，程式要排隊、報表要等、磁碟片會中毒。</p>
 
-(after: 4.5s)[<p>''【記憶碎片一：慢下來，先把問題想清楚】''悄然嵌合。</p>]
+<p style="--at:4.5s">''【記憶碎片一：慢下來，先把問題想清楚】''悄然嵌合。</p>
 
-(after: 7.5s)[<p>沒有 Ctrl+Z，也沒有 AI 幫忙除錯，每一次送出程式之前，都得先在腦袋裡跑過一遍。學長他們在電算中心門口等的不只是報表，而是自己到底有沒有想清楚。</p>]
+<p style="--at:7.5s">沒有 Ctrl+Z，也沒有 AI 幫忙除錯，每一次送出程式之前，都得先在腦袋裡跑過一遍。學長他們在電算中心門口等的不只是報表，而是自己到底有沒有想清楚。</p>
 
-(after: 12.5s)[<p>一陣綠光閃過，小芮又回到了那個黑底綠字的畫面前。</p>]
+<p style="--at:12.5s">一陣綠光閃過，小芮又回到了那個黑底綠字的畫面前。</p>
 
-(after: 15.5s)[<div class="paths">
-[[看向螢幕，檔案清單起了變化->磁碟目錄_已解鎖]]</div>]
+<div class="paths" style="--at:15.5s">
+[[看向螢幕，檔案清單起了變化->磁碟目錄_已解鎖]]</div>
 
 </div>
 </div>
 
 
 :: 磁碟目錄_已解鎖 [chapter0] {"position": "1000,250", "size": "100,100"}
-<div class="scene">
+<div class="scene wide">
 <div class="pic"><div class="frame"><img src="images/Time-Floppy_passage10.jpeg" alt="磁碟目錄_已解鎖">
-<div class="ov ov-dos line" style="left:28.8%; top:33.4%; width:51.5%; height:9%; font-size:4.4cqw;"><span class="dim">FRESHMAN.LOG（已讀取）</span></div>
-<div class="ov ov-dos line" style="left:28.8%; top:43.6%; width:51.5%; height:11.8%; font-size:5.4cqw;"><span class="lit">MATRIX.DAT</span></div>
-<div class="ov ov-dos line" style="left:28.8%; top:57.2%; width:51.5%; height:7.6%; font-size:4.6cqw;"><span>CAREER.EXE</span></div>
+<div class="ov ov-dos line crt" style="left:21.4%; top:30.6%; width:59%; height:10%; font-size:4.4cqw;"><span class="dim">FRESHMAN.LOG（已讀取）</span></div>
+<div class="ov ov-dos line crt" style="left:21.4%; top:44.4%; width:55%; height:11.4%; font-size:5.4cqw;"><span class="lit">MATRIX.DAT</span></div>
+<div class="ov ov-dos line crt" style="left:27.8%; top:59.4%; width:49.5%; height:11.4%; font-size:4.6cqw;"><span>CAREER.EXE</span></div>
 </div>
 </div>
 
@@ -316,12 +314,12 @@ bgm_end: audio/Time-Floppy_bgm7_end.mp3
 <img src="images/Time-Floppy_passage11.jpeg" alt="">
 <div class="lines">
 
-(after: 1.2s)[<p class="dos">「執行失敗：缺少 MATRIX.DAT。」</p>]
+<p class="dos" style="--at:1.2s">「執行失敗：缺少 MATRIX.DAT。」</p>
 
-(after: 4s)[<p>鎖頭裂開了一道縫，透出一點光。看來在走進職場之前，還有一門課要過。</p>]
+<p style="--at:4s">鎖頭裂開了一道縫，透出一點光。看來在走進職場之前，還有一門課要過。</p>
 
-(after: 7.5s)[<div class="paths">
-[[按下 Esc，回到磁碟目錄->磁碟目錄_已解鎖]]</div>]
+<div class="paths" style="--at:7.5s">
+[[按下 Esc，回到磁碟目錄->磁碟目錄_已解鎖]]</div>
 
 </div>
 </div>
@@ -401,21 +399,21 @@ bgm_end: audio/Time-Floppy_bgm7_end.mp3
 :: 碎片二：抽象的階梯 [chapter2 shard] {"position": "1000,700", "size": "100,100"}
 <div class="cinema">
 <img class="backdrop" src="images/Time-Floppy_passage14.jpeg" alt="">
-<img src="images/Time-Floppy_passage14.jpeg" alt="">
+<img class="full bright" src="images/Time-Floppy_passage14.jpeg" alt="">
 <div class="lines">
 
-(after: 1.2s)[<p>''【記憶碎片二：抽象的階梯】''嵌合歸位。</p>]
+<p style="--at:1.2s">''【記憶碎片二：抽象的階梯】''嵌合歸位。</p>
 
-(after: 4s)[<p>學長說，越抽象的東西，越不要只用傳統的方式去硬記。去接觸不同的事物，試著跟生活裡的東西聯想在一起，舉一反三、融會貫通。</p>]
+<p style="--at:4s">學長說，越抽象的東西，越不要只用傳統的方式去硬記。去接觸不同的事物，試著跟生活裡的東西聯想在一起，舉一反三、融會貫通。</p>
 
-(after: 8.5s)[<p>如果卡住了，也許是之前有些東西沒學好，那就回頭把它再看一遍；或者先學別的東西，之後會有機會再回來。</p>]
+<p style="--at:8.5s">如果卡住了，也許是之前有些東西沒學好，那就回頭把它再看一遍；或者先學別的東西，之後會有機會再回來。</p>
 
-(after: 12.5s)[<p>原來卡住不是因為自己笨，只是還站在下面幾階。</p>]
+<p style="--at:12.5s">原來卡住不是因為自己笨，只是還站在下面幾階。</p>
 
-(after: 15.5s)[<p>磁碟機又轉了起來。螢幕上，CAREER.EXE 旁的鎖頭啪地一聲打開了。</p>]
+<p style="--at:15.5s">磁碟機又轉了起來。螢幕上，CAREER.EXE 旁的鎖頭啪地一聲打開了。</p>
 
-(after: 19s)[<div class="paths">
-[[執行 CAREER.EXE->畢業典禮後的月台]]</div>]
+<div class="paths" style="--at:19s">
+[[執行 CAREER.EXE->畢業典禮後的月台]]</div>
 
 </div>
 </div>
@@ -519,19 +517,19 @@ bgm_end: audio/Time-Floppy_bgm7_end.mp3
 :: 碎片三：拆解問題的能力 [chapter3 shard] {"position": "1250,850", "size": "100,100"}
 <div class="cinema">
 <img class="backdrop" src="images/Time-Floppy_passage18.jpeg" alt="">
-<img src="images/Time-Floppy_passage18.jpeg" alt="">
+<img class="full bright" src="images/Time-Floppy_passage18.jpeg" alt="">
 <div class="lines">
 
-(after: 1.2s)[<p>''【記憶碎片三：定義問題、拆解問題的能力】''重重嵌合。</p>]
+<p style="--at:1.2s">''【記憶碎片三：定義問題、拆解問題的能力】''重重嵌合。</p>
 
-(after: 4.5s)[<p>學長念的 AI，整整等了十年才等到屬於它的時代；而他沒有停在月台上等，而是先搭上眼前那班車。</p>]
+<p style="--at:4.5s">學長念的 AI，整整等了十年才等到屬於它的時代；而他沒有停在月台上等，而是先搭上眼前那班車。</p>
 
-(after: 8.5s)[<p>那些看起來像繞路的每一站，都沒有白坐。真正帶得走的，從來不是某一種程式語言，而是把一個大問題拆成小問題的方法。</p>]
+<p style="--at:8.5s">那些看起來像繞路的每一站，都沒有白坐。真正帶得走的，從來不是某一種程式語言，而是把一個大問題拆成小問題的方法。</p>
 
-(after: 13s)[<p>列車放慢速度，車窗外的天色，染成一片橘紅。</p>]
+<p style="--at:13s">列車放慢速度，車窗外的天色，染成一片橘紅。</p>
 
-(after: 16s)[<div class="paths">
-[[列車到站，車門打開->黃昏的排球場]]</div>]
+<div class="paths" style="--at:16s">
+[[列車到站，車門打開->黃昏的排球場]]</div>
 
 </div>
 </div>
@@ -644,9 +642,7 @@ bgm_end: audio/Time-Floppy_bgm7_end.mp3
 
 :: 報表紙上的字 [chapter0] {"position": "1650,850", "size": "100,100"}
 <div class="scene">
-<div class="pic"><div class="frame"><img src="images/Time-Floppy_passage23.jpeg" alt="報表紙上的字">
-<div class="ov ov-pen paper" style="left:31%; top:27%; width:39%; font-size:2.9cqw;"><span>去玩、去學、去認識人——</span><span>但要帶著目標。</span></div>
-</div>
+<div class="pic"><img src="images/Time-Floppy_passage23.jpeg" alt="報表紙上的字">
 </div>
 
 <div class="txt">
@@ -673,15 +669,22 @@ bgm_end: audio/Time-Floppy_bgm7_end.mp3
 <img class="w40" src="images/Time-Floppy_passage24.jpeg" alt="終點亦是起點">
 <div class="lines">
 
-(after: 1.2s)[<p>她傳了一則訊息給同學：「明天系學會的活動，一起去吧？」</p>]
-(after: 3.5s)[<p>走出圖書館時，天已經快亮了，一架早班飛機劃過城市上空。</p>]
-(after: 6s)[<p>故事在這裡告一段落。也許現在的你，也正卡在某一門看不懂的課、某一份做不完的作業，或是一個不知道該往哪裡去的路口。</p>]
-(after: 9.5s)[<p>但請記得：卡住很正常，繞路也不白走。先把問題想清楚，再一步一步拆開它。</p>]
-(after: 12.5s)[<div class="paths">
-[[插入你自己的磁碟片，寫下屬於你的下一行程式->start]]</div>]
+<p style="--at:1.2s">她傳了一則訊息給同學：「明天系學會的活動，一起去吧？」</p>
+<p style="--at:3.5s">走出圖書館時，天已經快亮了，一架早班飛機劃過城市上空。</p>
+<p style="--at:6s">故事在這裡告一段落。也許現在的你，也正卡在某一門看不懂的課、某一份做不完的作業，或是一個不知道該往哪裡去的路口。</p>
+<p style="--at:9.5s">但請記得：卡住很正常，繞路也不白走。先把問題想清楚，再一步一步拆開它。</p>
+<div class="paths" style="--at:12.5s">
+[[插入你自己的磁碟片，寫下屬於你的下一行程式->start]]</div>
 <div class="credits">
-<img src="images/Time-Floppy_avatar.jpeg" alt="開發者頭像">
-<p>開發團隊</p><p>東吳大學資訊管理學系</p><p>Hsiao Pei Hsuan</p>
+<p>開發團隊</p><p>東吳大學資訊管理學系</p>
+<div class="team">
+<div class="member"><img src="images/Time-Floppy_avatar.jpeg" alt=""><p>王辰琳</p></div>
+<div class="member"><img src="images/Time-Floppy_avatar.jpeg" alt=""><p>蕭姵萱</p></div>
+<div class="member"><img src="images/Time-Floppy_avatar.jpeg" alt=""><p>何芊薇</p></div>
+<div class="member"><img src="images/Time-Floppy_avatar.jpeg" alt=""><p>鄭秉正</p></div>
+<div class="member"><img src="images/Time-Floppy_avatar.jpeg" alt=""><p>劉子禎</p></div>
+<div class="member"><img src="images/Time-Floppy_avatar.jpeg" alt=""><p>蔡漢斯</p></div>
+</div>
 <p class="role">腳本協作：Claude ｜ 圖片生成：Gemini</p>
 </div>
 </div>
@@ -690,34 +693,6 @@ bgm_end: audio/Time-Floppy_bgm7_end.mp3
 
 :: 返回按鈕 [header] {"position": "100,100", "size": "100,100"}
 (unless: (passage:)'s tags contains "cover")[<div class="back">(link-undo: "← 返回上一頁")</div>]
-
-
-:: 多組員版本 [chapter4 finale] {"position": "1800,1000", "size": "100,100"}
-<div class="ending">
-<img class="w40" src="images/Time-Floppy_passage24.jpeg" alt="終點亦是起點">
-<div class="lines">
-
-(after: 1.2s)[<p>她傳了一則訊息給同學：「明天系學會的活動，一起去吧？」</p>]
-(after: 3.5s)[<p>走出圖書館時，天已經快亮了，一架早班飛機劃過城市上空。</p>]
-(after: 6s)[<p>故事在這裡告一段落。也許現在的你，也正卡在某一門看不懂的課、某一份做不完的作業，或是一個不知道該往哪裡去的路口。</p>]
-(after: 9.5s)[<p>但請記得：卡住很正常，繞路也不白走。先把問題想清楚，再一步一步拆開它。</p>]
-(after: 12.5s)[<div class="paths">
-[[插入你自己的磁碟片，寫下屬於你的下一行程式->start]]</div>]
-
-<div class="credits">
-<p>開發團隊</p><p>東吳大學資訊管理學系</p>
-<div class="team">
-<div class="member"><img src="images/Time-Floppy_avatar.jpeg" alt="組員一"><p>組員一</p><p class="role">作者・訪談</p></div>
-<div class="member"><img src="images/Time-Floppy_avatar.jpeg" alt="組員二"><p>組員二</p><p class="role">腳本</p></div>
-<div class="member"><img src="images/Time-Floppy_avatar.jpeg" alt="組員三"><p>組員三</p><p class="role">圖片</p></div>
-<div class="member"><img src="images/Time-Floppy_avatar.jpeg" alt="組員四"><p>組員四</p><p class="role">Twine 製作</p></div>
-<div class="member"><img src="images/Time-Floppy_avatar.jpeg" alt="Claude"><p>Claude</p><p class="role">腳本協作</p></div>
-<div class="member"><img src="images/Time-Floppy_avatar.jpeg" alt="Gemini"><p>Gemini</p><p class="role">圖片生成</p></div>
-</div>
-</div>
-
-</div>
-</div>
 
 
 :: 音樂放置的語法 {"position": "100,400", "size": "100,100"}
@@ -938,6 +913,54 @@ poster 是影片載入前先顯示的圖。
     }).observe(document.body, { attributes: true, attributeFilter: ["tags"], subtree: true });
 
     setTimeout(sync, 0);
+})();
+
+
+/* ============================================================
+   點一下，立刻顯示全部文字（.cinema 與 .ending）
+   ------------------------------------------------------------
+   這兩種版面的文字會照 --at 的秒數一句一句出現。
+   不想等的讀者點一下畫面，或按空白鍵、Enter，就全部顯示。
+============================================================ */
+(function () {
+    function waiting() {
+        return document.querySelectorAll(".cinema:not(.skip), .ending:not(.skip)");
+    }
+
+    function skipAll() {
+        var boxes = waiting();
+        Array.prototype.forEach.call(boxes, function (b) { b.classList.add("skip"); });
+        return boxes.length > 0;
+    }
+
+    function setup(box) {
+        var paths = box.querySelector(".lines > .paths");
+        if (!paths || box.hasAttribute("data-skippable")) { return; }
+        box.setAttribute("data-skippable", "");
+        var hint = document.createElement("div");
+        hint.className = "skip-hint";
+        hint.textContent = "點一下畫面，顯示全部文字";
+        box.appendChild(hint);
+        /* 選項自己出現之後就不用再提示了 */
+        paths.addEventListener("animationstart", function (e) {
+            if (e.target === paths) { hint.remove(); }
+        });
+    }
+
+    /* 捕獲階段才收得到：Harlowe 會攔下部分點擊事件 */
+    document.addEventListener("click", function (e) {
+        if (e.target.closest && e.target.closest("tw-story") && !e.target.closest("tw-link")) { skipAll(); }
+    }, true);
+
+    document.addEventListener("keydown", function (e) {
+        if (e.key !== " " && e.key !== "Enter") { return; }
+        if (e.target.closest && e.target.closest("tw-link, input, button")) { return; }
+        if (skipAll()) { e.preventDefault(); }
+    }, true);
+
+    function scan() { Array.prototype.forEach.call(waiting(), setup); }
+    new MutationObserver(scan).observe(document.body, { childList: true, subtree: true });
+    scan();
 })();
 
 
@@ -1313,7 +1336,7 @@ img {
    ------------------------------------------------------------
    和 .scene 二選一的另一種版型，用在「一整幕只有一張畫面」的時刻。
    段落裡用 .cinema 就不要再包 .scene。
-   文字的出現時機由段落裡的 (after:) 巨集決定，
+   文字的出現時機由每一行的 style="--at:秒數" 決定，
    CSS 只負責版面和浮現的樣子。
 ------------------------------------------------------------ */
 .cinema {
@@ -1334,7 +1357,7 @@ img {
     inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: contain;              /* 本作品的圖都是直式（3:4）。
+    object-fit: contain;              /* 直式（3:4）的圖用這個預設值。
                                          用 cover 鋪滿橫式螢幕會裁掉上下一半以上，
                                          鎖頭、拼圖這些重點會被切掉，
                                          所以主圖改成完整顯示 */
@@ -1349,6 +1372,55 @@ img {
     object-fit: cover;
     filter: blur(28px) brightness(.5) saturate(1.1);
     transform: scale(1.12);           /* 模糊會讓邊緣變透明，放大一點把它推出視窗 */
+}
+
+/* 橫式的圖（4:3）比例接近視窗，直接鋪滿整個畫面。
+   用法：<img class="full" src="..."> */
+.cinema > img.full {
+    object-fit: cover;
+}
+
+/* 文字後面剛好很亮（發光的拼圖）時，再加上 bright：
+   中間偏下補一塊柔和的暗影，白字才讀得到。
+   用法：<img class="full bright" src="...">，直式的圖寫 class="bright" */
+.cinema:has(> img.bright)::after {
+    background:
+        radial-gradient(ellipse 48% 46% at 50% 62%, rgba(0, 0, 0, .74) 0%, rgba(0, 0, 0, .62) 50%, rgba(0, 0, 0, 0) 100%),
+        linear-gradient(to top, rgba(0, 0, 0, .88) 0%, rgba(0, 0, 0, .35) 35%, rgba(0, 0, 0, 0) 65%);
+}
+
+/* 底圖只取原圖右上角的星空：報表紙、拼圖這些亮的東西，模糊後會變成突兀的光斑 */
+.cinema > img.backdrop.sky {
+    object-position: 50% 0;
+    transform: scale(2.6);
+    transform-origin: 94% 8%;
+}
+
+/* 直式的圖放在橫式視窗裡，兩側會露出一條明顯的直線邊界。
+   讓圖的左右邊緣漸漸變透明，融進後面那張模糊的底圖 */
+@media (min-aspect-ratio: 1/1) {
+    .cinema > img:not(.backdrop):not(.full) {
+        left: 50%;
+        right: auto;
+        width: auto;                  /* 寬度跟著圖走，遮罩才會剛好落在圖的邊緣 */
+        max-width: 100%;
+        transform: translateX(-50%);
+        -webkit-mask-image: linear-gradient(to right, transparent, #000 24%, #000 76%, transparent);
+        mask-image: linear-gradient(to right, transparent, #000 24%, #000 76%, transparent);
+    }
+}
+
+/* 手機直拿時視窗比圖窄很多，鋪滿會把主體裁掉，改回完整顯示 */
+@media (max-aspect-ratio: 1/1) {
+    .cinema > img:not(.backdrop) {
+        top: 50%;
+        bottom: auto;
+        height: auto;
+        object-fit: contain;
+        transform: translateY(-50%);
+        -webkit-mask-image: linear-gradient(to bottom, transparent, #000 18%, #000 82%, transparent);
+        mask-image: linear-gradient(to bottom, transparent, #000 18%, #000 82%, transparent);
+    }
 }
 
 .cinema::after {
@@ -1390,16 +1462,43 @@ img {
 }
 
 .cinema .lines p,
-.cinema .lines .paths {
-    animation: fade-up 1.8s ease-out both;
-                                      /* (after:) 讓元素在指定秒數後才進 DOM，
-                                         一進來就跑這個動畫。
+.cinema .lines .paths,
+.ending .lines > p,
+.ending .lines > .paths {
+    animation: fade-up 1.8s ease-out var(--at, 0s) both;
+                                      /* --at 是這一行在進場後第幾秒出現，寫在段落裡：
+                                         <p style="--at:4s">文字</p>
                                          1.8 秒是刻意放慢的：這一幕的重點是停頓 */
+}
+
+/* 讀者點一下畫面（或按空白鍵、Enter），剩下的文字立刻全部出現。
+   skip 這個 class 由 StoryScript 加上 */
+.cinema.skip .lines p,
+.cinema.skip .lines .paths,
+.ending.skip .lines > p,
+.ending.skip .lines > .paths {
+    animation: none;
+}
+
+.skip-hint {
+    position: fixed;
+    right: 1.4rem;
+    bottom: 1.1rem;
+    z-index: 2;
+    font-size: .8em;
+    color: rgba(242, 237, 230, .75);
+    text-shadow: 0 1px 6px rgba(0, 0, 0, .9);
+    pointer-events: none;             /* 只是提示，點哪裡都有效 */
+}
+
+.skip .skip-hint {
+    display: none;
 }
 
 @keyframes fade-up {
     from {
         opacity: 0;
+        visibility: hidden;           /* 還沒出現的選項不能被點到 */
         transform: translateY(18px);
     }
 }
@@ -1543,7 +1642,7 @@ img {
 
 .ending .lines > br,
 .ending .lines > tw-consecutive-br {
-    display: none;                    /* 每個 (after:) 各佔一行，
+    display: none;                    /* 每一句各佔一行，
                                          行與行之間的換行會變成多餘的空白，擋掉 */
 }
 
@@ -1779,6 +1878,12 @@ tw-passage:has(.cinema) .back:hover {
     line-height: 1.6;
 }
 
+/* 圖上的螢幕本來就是空白的（磁碟目錄_已解鎖）：不需要遮色塊，字直接亮在螢幕上 */
+.ov-dos.line.crt {
+    background: none;
+    box-shadow: none;
+}
+
 /* 原子筆手寫字：磁碟片標籤、報表紙 */
 .ov-pen {
     padding: 1cqw 1.6cqw;
@@ -1917,6 +2022,8 @@ tw-passage:has(.cinema) .back:hover {
     .more,
     .cinema .lines p,
     .cinema .lines .paths,
+    .ending .lines > p,
+    .ending .lines > .paths,
     .ending,
     .ov-dos .lit,
     .ov-dos .cursor {
